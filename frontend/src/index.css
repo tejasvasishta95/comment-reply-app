@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.container {
+  max-width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 6px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input,
+textarea {
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  height: 70px;
+  resize: vertical;
+}
+
+button {
+  padding: 8px 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.comment {
+  border-left: 3px solid #2563eb;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  background: #fafafa;
+}
+
+.comment p {
+  margin: 0 0 6px 0;
+}
+
+.reply-btn {
+  font-size: 12px;
+  padding: 4px 10px;
+  background: #6b7280;
+}
+
+.reply-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.reply-form input {
+  flex: 1;
+}
+
+.replies {
+  margin-left: 25px;
+  margin-top: 10px;
+}
+
+.replies .comment {
+  border-left-color: #10b981;
+}
+
+.empty {
+  color: gray;
+}
